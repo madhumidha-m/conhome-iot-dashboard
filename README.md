@@ -2,8 +2,7 @@
 
 A full-stack smart home website to manage rooms and appliances, switch devices on or off, monitor electricity usage from ESP32 devices, and set simple automation rules.
 
-> **Team project** built by **Madhumidha M** and **Gopika** during an internship at Tarcin Robotic LLP.
-
+> > **Team project** built by [Madhumidha M](https://github.com/madhumidha-m) and [Gopika S](https://github.com/Gopika-s-alt) during an internship at Tarcin Robotic LLP. This repository is a cleaned-up copy with a database setup script and documentation.
 ## Features
 
 - **Authentication:** sign-up with email OTP verification, login, forgot / reset password (JWT + bcrypt-hashed passwords).
@@ -80,6 +79,13 @@ curl -X POST http://localhost:4000/api/current -H "Content-Type: application/jso
 | `/api/enroll`, `/api/register/validate/:deviceId` | ESP32 enrollment |
 | `/api/current` | Energy readings (ESP32 POST, user GET) |
 | `/api/members`, `/api/settings`, `/api/alerts` | Members, settings, notifications |
+
+## Contributors
+
+| Name | GitHub |
+|------|--------|
+| Madhumidha M | [@madhumidha-m](https://github.com/madhumidha-m) |
+| Gopika S | [@Gopika-s-alt](https://github.com/Gopika-s-alt) |
 
 ## Notes
 
